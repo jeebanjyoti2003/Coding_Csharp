@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>Coding_Csharp.Program</StartupObject>
+    <StartupObject>Coding_Csharp.Swap_Two_values_without_3rdVar</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -68,6 +68,7 @@
     <Compile Include="Split the string into words and reverse non-palindrome words.cs" />
     <Compile Include="SumOfDigit.cs" />
     <Compile Include="Sum_of_All_Element_in_a-Array.cs" />
+    <Compile Include="Swap_Two_values_without_3rdVar.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
